@@ -48,3 +48,8 @@ export default async function ProductPage() {
     </div>
   )
 }
+
+export const metadata = {
+  title: 'Coffee Shop | Team',
+  description: 'Team Page',
+};

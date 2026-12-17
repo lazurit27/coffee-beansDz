@@ -34,3 +34,8 @@ export default function PostsPage() {
     </div>
   );
 }
+
+export const metadata = {
+  title: 'Coffee Shop | Posts',
+  description: 'Posts Page',
+};

@@ -8,10 +8,14 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
-model coffee_database {
-  id String @id @default(auto()) @map("_id") @db.ObjectId
+model Coffee {
+  id          String   @id @default(auto()) @map("_id") @db.ObjectId
+  name        String
+  base_price  Float
+  description String?
+  createdAt   DateTime @default(now()) @db.Date
 
-  @@map("coffee database")
+  @@map("coffee")
 }
 
 model Posts {
